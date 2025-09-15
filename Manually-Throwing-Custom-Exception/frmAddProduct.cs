@@ -27,7 +27,23 @@ namespace Manually_Throwing_Custom_Exception
 
         private void frmAddProduct_Load(object sender, EventArgs e)
         {
+            string[] ListOfProductCategory = {
+                "Beverages",
+                "Bread/Bakery",
+                "Canned/Jarred Goods",
+                "Dairy",
+                "Frozen Goods",
+                "Meat",
+                "Personal Care",
+                "Other"
+            };
 
+            foreach (string category in ListOfProductCategory)
+            {
+                cbCategory.Items.Add(category);
+            }
         }
+
     }
+    
 }
