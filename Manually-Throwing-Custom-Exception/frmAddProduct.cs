@@ -12,9 +12,17 @@ namespace Manually_Throwing_Custom_Exception
 {
     public partial class frmAddProduct : Form
     {
+        private string _ProductName, _Category, _MfgDate, _ExpDate, _Description;
+        private int _Quantity;
+        private double _SellPrice;       
+        private BindingList<ProductClass> showProductList;
+
         public frmAddProduct()
         {
             InitializeComponent();
+            showProductList = new BindingList<ProductClass>();
+            gridViewProductList.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            gridViewProductList.DataSource = showProductList;
         }
 
         private void frmAddProduct_Load(object sender, EventArgs e)
