@@ -69,6 +69,7 @@
             this.btnAddProduct.TabIndex = 30;
             this.btnAddProduct.Text = "AddProduct";
             this.btnAddProduct.UseVisualStyleBackColor = false;
+            this.btnAddProduct.Click += new System.EventHandler(this.btnAddProduct_Click);
             // 
             // richTxtDescription
             // 

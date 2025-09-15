@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -11,7 +12,7 @@ namespace Manually_Throwing_Custom_Exception
         private int _Quantity;
         private double _SellingPrice;
         private string _ProductName, _Category, _ManufacturingDate, _ExpirationDate, _Description;
-
+        
         public ProductClass(string ProductName, string Category, string MfgDate, string ExpDate,
                             double Price, int Quantity, string Description)
         {
@@ -22,6 +23,7 @@ namespace Manually_Throwing_Custom_Exception
             this._ManufacturingDate = MfgDate;
             this._ExpirationDate = ExpDate;
             this._Description = Description;
+            
         }
 
         public string productName
