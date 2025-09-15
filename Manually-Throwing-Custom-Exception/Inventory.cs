@@ -16,5 +16,10 @@ namespace Manually_Throwing_Custom_Exception
         {
             InitializeComponent();
         }
+
+        private void frmAddProduct_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
