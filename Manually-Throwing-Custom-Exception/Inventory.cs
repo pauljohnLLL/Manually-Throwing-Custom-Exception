@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace Manually_Throwing_Custom_Exception
 {
-    public partial class Inventory : Form
+    public partial class frmAddProduct : Form
     {
-        public Inventory()
+        public frmAddProduct()
         {
             InitializeComponent();
         }

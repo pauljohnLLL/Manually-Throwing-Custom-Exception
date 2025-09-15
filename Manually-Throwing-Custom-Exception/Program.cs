@@ -16,7 +16,7 @@ namespace Manually_Throwing_Custom_Exception
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Inventory());
+            Application.Run(new frmAddProduct());
         }
     }
 }
